@@ -40,4 +40,10 @@
     width: 100%;
     border: none;
   }
+  
+  /* add google scholar icon */
+  .ai-google-scholar {
+  font-size: 1.3em;
+  vertical-align: middle;
+}
 </style>

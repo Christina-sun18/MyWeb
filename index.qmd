@@ -6,12 +6,13 @@ format:
     include-in-header: 
       text: |
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 about: 
   template: trestles
   links:
     - icon: linkedin 
       href: https://linkedin.com/in/yuru-sun
-    - icon: google scholar
+    - text: '<i class="ai ai-google-scholar" title="Google Scholar" aria-label="Google Scholar"></i>'
       href: https://scholar.google.com/citations?user=bwOOxQIAAAAJ&hl=en
     - icon: github
       href: https://github.com/Christina-sun18
