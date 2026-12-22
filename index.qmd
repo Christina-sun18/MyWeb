@@ -27,6 +27,4 @@ I hold a PhD in financial econmetrics from Monash University, Department of Econ
 
 🎓 Bachelor of Commerce (First Class Honors), Monash University
 
-## Job Market Paper
-
-📝 [Learning Financial Jumps with Infinite Gaussian Mixture](papers/YS_JobMarketPaper.pdf)
+## 
